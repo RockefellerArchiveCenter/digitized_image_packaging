@@ -1,5 +1,16 @@
 # Changelog
 
+## [1.1.6](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/compare/v1.1.5...v1.1.6) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** Scheduled dependency updates ([cf95000](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/commit/cf950007d8f6aeb522572bc0d3a9b0e422553fd5))
+* **deps:** Scheduled dependency updates ([cf95000](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/commit/cf950007d8f6aeb522572bc0d3a9b0e422553fd5))
+* **deps:** Scheduled dependency updates ([217ccdd](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/commit/217ccddd50d31859e057bf7be485f85cb029f48e))
+* **deps:** Scheduled dependency updates ([217ccdd](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/commit/217ccddd50d31859e057bf7be485f85cb029f48e))
+* **deps:** Scheduled dependency updates ([5397c95](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/commit/5397c95e452bcf6f7446e8511834ab9159aa913a))
+
 ## [1.1.5](https://github.com/RockefellerArchiveCenter/digitized_image_packaging/compare/v1.1.4...v1.1.5) (2026-11-19)
 
 
